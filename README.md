@@ -3,7 +3,7 @@
 </p>
 
 <p align="center"><b>Final-year Computer Application Development student · Emeris · South Africa</b><br/>
-<a href="https://www.linkedin.com/in/braeden-naidoo-ba154b260/">LinkedIn</a> &nbsp;·&nbsp;</p>
+<a href="https://www.linkedin.com/in/braeden-naidoo-ba154b260/">LinkedIn</a></p>
 
 ## About me
 
